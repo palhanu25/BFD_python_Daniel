@@ -1,3 +1,6 @@
+#                  EXERCICIO 1
+#                 VVVVVVVVVVVVV
+
 class Carros_informações:#criando a classe de informações de carros
     def __init__(self, modelo, marca, ano_de_lancamento, potencia, tipo_de_cambio, preco_lancamento):
     #colocando valores nos atributos
@@ -79,13 +82,6 @@ print(Carro3.retorna_preco_de_lancamento())
 #       EXERCICIO 2 
 #      VVVVVVVVVVVV
 
-
-
-
-
-
-
-
 #Classe pai
 class Cliente:
     def __init__(self,nome,cpf,endereco):
@@ -146,4 +142,46 @@ pessoa1 = Conta_Corrente(nome = "daniel", cpf = "231.212.122-12", endereco= "min
 #pessoa1.consutar_saldo()
 #pessoa1.alterar_inf_cliente("pedro", "minas gerais")
 #pessoa1.consultar_info_cliente()
+
+
+
+
+
+
+
+
+
+
+
+#         EXERCICIO 3
+#       VVVVVVVVVVVVVVV
+
+#fun planetas
+class Planeta:
+    def __init__(self,nome, raio_equatorial, distancia_do_sol, composicao):
+        self.nome = nome
+        self.raio_equatorial = raio_equatorial
+        self.distancia_do_sol = distancia_do_sol
+        self.composicao = composicao
+
+    def apresentacao(self):
+        print(f"Nome = {self.nome}")
+        print(f"Raio equatorial = {self.raio_equatorial}")
+        print(f"Distancia do sol = {self.distancia_do_sol}")
     
+def calc_distancia_planeta(distancia_do_sol):
+    return distancia_do_sol / 150
+
+#objetos/instancias 
+planeta1 = Planeta("Terra", 6371, 149.6, "Rochoso")
+planeta2 = Planeta("Vênus",6051.8 ,106, "Rochoso") 
+planeta3 = Planeta("Júpiter", 69911, 778 , "Gasoso")
+
+planeta1.apresentacao()
+
+#planeta1.calc_distancia_planeta()                   
+
+#chamando 
+print(calc_distancia_planeta(planeta3.distancia_do_sol))
+print(calc_distancia_planeta(planeta2.distancia_do_sol))
+print(calc_distancia_planeta(planeta1.distancia_do_sol))4
