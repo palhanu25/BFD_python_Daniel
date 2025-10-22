@@ -64,3 +64,86 @@ print(Carro3.retorna_ano_de_lancamento())
 print(Carro3.retorna_potencia())
 print(Carro3.retorna_tipo_de_cambio())
 print(Carro3.retorna_preco_de_lancamento())
+
+
+
+
+
+
+
+
+
+
+
+
+#       EXERCICIO 2 
+#      VVVVVVVVVVVV
+
+
+
+
+
+
+
+
+#Classe pai
+class Cliente:
+    def __init__(self,nome,cpf,endereco):
+        self.nome= nome
+        self.cpf = cpf
+        self.endereco = endereco
+
+#CLasse filha/filho 
+class Conta_Corrente(Cliente):
+    def __init__(self,nome,cpf,endereco,saldo):
+
+        #para inicializar a classe filha
+        super().__init__(nome,cpf,endereco) 
+        self._saldo = saldo
+        saldo = 0
+    
+    #Função depositar 
+    def depositar(self, valor):
+        if valor > 0:
+            self._saldo = self._saldo + valor
+            print(f"O valor do deposito foi de {valor}R$ e agora seu saldo é de {self._saldo}R$.")
+        else:
+            print("Valor insuficiente.")
+
+    #Função sacar
+    def sacar(self, valor):
+        if valor > 0 and valor <= self._saldo:
+            self._saldo = self._saldo - valor
+            print(f"O valor sacado foi de {valor} seu saldo agora é de {self._saldo}.") 
+        else:
+            print("Voce não tem todo esse valor.")
+
+    #Função Consutar saldo 
+    def consultar_saldo(self):
+        return print(f"Seu saldo é de {self._saldo}")
+
+    #Função consultar informações do cliente
+    def consultar_info_cliente(self):
+        print(f"Nome = {self.nome}")
+        print(f"CPF = {self.cpf}")
+        print(f"Endereço = {self.endereco}")
+        return
+    #função alterar informações do cliente
+    def alterar_inf_cliente(self,nome, endereco):
+        self.nome = nome 
+        self.endereco = endereco
+     
+        
+
+    
+
+#Objeto/Instancia
+pessoa1 = Conta_Corrente(nome = "daniel", cpf = "231.212.122-12", endereco= "minas gerais", saldo=1000)
+
+
+#pessoa1.depositar(1)
+#pessoa1.sacar(10001)
+#pessoa1.consutar_saldo()
+#pessoa1.alterar_inf_cliente("pedro", "minas gerais")
+#pessoa1.consultar_info_cliente()
+    
