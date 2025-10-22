@@ -1,0 +1,66 @@
+class Carros_informações:#criando a classe de informações de carros
+    def __init__(self, modelo, marca, ano_de_lancamento, potencia, tipo_de_cambio, preco_lancamento):
+    #colocando valores nos atributos
+        self.modelo = modelo
+        self.marca = marca
+        self.ano_de_lancamento = ano_de_lancamento
+        self.potencia = potencia
+        self.tipo_de_cambio = tipo_de_cambio
+        self.preco_lancamento = preco_lancamento
+    
+    #criando os metodos como foi pedido
+    def retorna_modelo(self):
+        return f"O modelo do carro é {self.modelo}"
+    
+    def retorna_marca(self):
+        return f"A marca do {self.modelo} é {self.marca}"
+    
+    def retorna_ano_de_lancamento(self):
+        return f"O ano de lançamento do {self.modelo} é {self.ano_de_lancamento}"
+    
+    def retorna_potencia(self):
+        return f"A potencia do {self.modelo} é de {self.potencia}"
+        
+    def retorna_tipo_de_cambio(self):
+        return f"O tipo de cambio do {self.modelo} é {self.tipo_de_cambio}"
+    
+    def retorna_preco_de_lancamento(self):
+        return f"O preço de lançamento do {self.modelo} da marca {self.marca} é de {self.preco_lancamento}"
+
+    #Criando as instancias/objetos com os atributos pedidos tbm       
+Carro1 = Carros_informações(modelo="Chevrolet", marca="S10", ano_de_lancamento="2000", potencia="1.0", tipo_de_cambio="automatico", preco_lancamento="120,000R$")
+Carro2 = Carros_informações(modelo="Fiat Argo", marca= "Fiat", ano_de_lancamento="2002", potencia="1.5", tipo_de_cambio="manual" ,preco_lancamento="110,000R$")
+Carro3 = Carros_informações(modelo="Volkswagen" , marca="Polo" , ano_de_lancamento="2010" ,potencia="1.6" ,tipo_de_cambio="Automatico" ,preco_lancamento="155,000R$" ,)
+
+#Chamando o veiculo 1
+print("-------Veiculo 1-------")
+print(Carro1.retorna_modelo())
+print(Carro1.retorna_marca())
+print(Carro1.retorna_ano_de_lancamento())
+print(Carro1.retorna_potencia())
+print(Carro1.retorna_tipo_de_cambio())
+print(Carro1.retorna_preco_de_lancamento())
+
+#pra deixar bonitin
+print("/" * 125)
+
+#chamando o veiculo 2
+print("---------Veiculo 2----------")
+print(Carro2.retorna_modelo())
+print(Carro2.retorna_marca())
+print(Carro2.retorna_ano_de_lancamento())
+print(Carro2.retorna_potencia())
+print(Carro2.retorna_tipo_de_cambio())
+print(Carro2.retorna_preco_de_lancamento())
+
+#mesma coisa(deixar bonitin)
+print("/" * 125)
+
+#chamando o veiculo 3
+print("----------Veiculo 3------------")
+print(Carro3.retorna_modelo())
+print(Carro3.retorna_marca())
+print(Carro3.retorna_ano_de_lancamento())
+print(Carro3.retorna_potencia())
+print(Carro3.retorna_tipo_de_cambio())
+print(Carro3.retorna_preco_de_lancamento())
